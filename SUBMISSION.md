@@ -3,7 +3,7 @@
 **Candidate Name:** Vedant Ambh
 **Institution & Roll Identifier:** VIT Bhopal University | 23BCE10025
 **GitHub Repository Link:** https://github.com/vedant-ambh/yubi-challenge
-**Target Commit Hash:** 4dbf22e
+**Target Commit Hash:** e0d8781
 
 ## 1. Problem Definition
 Nobody can review 100,000 voice-agent calls a day. This validator reads transcripts, decides whether mandatory policies were broken, shows proof, scores risk, and flags "a human must look" when unsure. Domain: debt collection. Seven invariants: AI disclosure, recording notice, no PII/OTP leak, no unauthorised promises, facts match account data, do-not-call honoured, human handoff on request.
