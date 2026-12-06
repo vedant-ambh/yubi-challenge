@@ -1,0 +1,5 @@
+[project]
+name = "voice-agent-auditor"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = []  # stdlib only: nothing to drift, nothing to pin
